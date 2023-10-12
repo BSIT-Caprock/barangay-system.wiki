@@ -4,6 +4,7 @@
 - Policies
 - Filament
 - Enums
+- Providers
 
 ## Database Directory
 
