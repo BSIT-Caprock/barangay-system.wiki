@@ -15,3 +15,4 @@
 
 ## References 
 - https://laravel.com/docs/10.x/structure
+- https://www.tutorialspoint.com/laravel/laravel_application_structure.htm
