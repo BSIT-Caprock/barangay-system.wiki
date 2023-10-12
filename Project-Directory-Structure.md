@@ -13,5 +13,5 @@
 - seeders
 - factories
 
-References: 
+## References 
 - https://laravel.com/docs/10.x/structure
