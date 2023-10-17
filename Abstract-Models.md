@@ -1,6 +1,6 @@
 ## KeyModel
 
-A KeyModel is a model that has one or more RecordModels. Its database table contains an id and timestamp.a
+A KeyModel is a model that has one or more RecordModels. Its database table contains an id and timestamp.
 
 ## RecordModel
 
