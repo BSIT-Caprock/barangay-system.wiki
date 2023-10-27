@@ -1,3 +1,8 @@
+## Schema
+
+[2023-10-27.zip](https://github.com/BSIT-Caprock/barangay-system/files/13184307/2023-10-27.zip)
+
+
 ## Database\Migrations
 
 - ...create_barangays...
