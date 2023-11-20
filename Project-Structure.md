@@ -16,7 +16,7 @@ Contains resources and components for the Filament admin panel.
 
 Subdirectories: 
 
-- **Plugins** - Contains helper classes for using Filament plugins.
+- **Actions** - Contains custom filament actions.
 - **Resources** - Contains Filament resources and components for the Filament admin panel.
 
 # The Models Directory
