@@ -55,7 +55,7 @@ Contains [global scopes](https://laravel.com/docs/10.x/eloquent#global-scopes).
 
 Path: `database/data`
 
-Contains data files, such as seed data used during database seeding.
+Contains data files used as seed data used during database seeding.
 
 # The Factories Directory
 
