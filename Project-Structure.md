@@ -16,16 +16,8 @@ Contains resources and components for the Filament admin panel.
 
 Subdirectories: 
 
-- Plugins
-- Resources
-
-## Plugins
-
-Contains helper classes for using Filament plugins.
-
-## Resources
-
-Contains Filament resources and components for the Filament admin panel.
+- **Plugins** - Contains helper classes for using Filament plugins.
+- **Resources** - Contains Filament resources and components for the Filament admin panel.
 
 # The Models Directory
 
@@ -35,21 +27,9 @@ Contains Eloquent model classes representing database tables.
 
 Subdirectories: 
 
-- Listeners
-- Relationships
-- Scopes
-
-## Listeners
-
-Contains traits which [register closures](https://laravel.com/docs/10.x/eloquent#events-using-closures) that execute when various model events are dispatched. 
-
-## Relationships
-
-Contains traits which define [relationships](https://laravel.com/docs/10.x/eloquent-relationships) and provide associated attributes, [local scopes](https://laravel.com/docs/10.x/eloquent#local-scopes), and methods to models.
-
-## Scopes
-
-Contains [global scopes](https://laravel.com/docs/10.x/eloquent#global-scopes).
+- **Listeners** - Contains traits which [register closures](https://laravel.com/docs/10.x/eloquent#events-using-closures) that execute when various model events are dispatched. 
+- **Relationships** - Contains traits which define [relationships](https://laravel.com/docs/10.x/eloquent-relationships) and provide associated attributes, [local scopes](https://laravel.com/docs/10.x/eloquent#local-scopes), and methods to models.
+- **Scopes** - Contains [global scopes](https://laravel.com/docs/10.x/eloquent#global-scopes).
 
 # The Data Directory
 
