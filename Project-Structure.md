@@ -35,7 +35,7 @@ Subdirectories:
 
 Path: `database/data`
 
-Contains data files used as seed data used during database seeding.
+Contains data files used as seed data during database seeding.
 
 # The Factories Directory
 
