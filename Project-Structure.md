@@ -85,4 +85,4 @@ Contains feature tests, which test the application's features by interacting wit
 
 Path: `tests/Unit`
 
-Contains unit tests, which test application-independent pieces of code, such as algorithms. 
+Contains unit tests, which test application-independent pieces of code, such as general computer algorithms. 
